@@ -1,26 +1,30 @@
-
+import { useLanguage } from '../../context/LanguageContext'
 import { Cards } from './Cards'
-import'./Projects.css'
+import './Projects.css'
 import { Project } from './Project'
 
-export function Projects(){
-    return(
-        
-        <section className='part_2'>
-          <div className='titles'>
-            <span> <span className='text_color'>#</span>projects</span>
-            <div className='linea_horizontal'></div>
-            <span className='projects_span2'>View all ~~{'>'}</span>
-          </div>
+export function Projects() {
+  const { t } = useLanguage();
+  return (
 
-          <div className='part2_card'>
-            
-          
-          {Cards.map(function(Card,i){return <Project prueba={'Ejemplo ' + i} data={Card} key={i}></Project>
-    })}
+    <section className='part_2'>
+      <div className='titles'>
+        <span> <span className='text_color'>#</span>{t.projects.title}</span>
+        <div className='linea_horizontal'></div>
+        <a className='projects_span2' href='https://github.com/marlenejerusalen' target='_blank' rel='noreferrer'>
+          {t.projects.viewAll}
+        </a>
+      </div>
 
-          </div>
-         
-        </section>
-    )
+      <div className='part2_card'>
+
+
+        {Cards.map(function (Card) {
+          return <Project data={Card} key={Card.id}></Project>
+        })}
+
+      </div>
+
+    </section>
+  )
 }

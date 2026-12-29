@@ -1,24 +1,33 @@
-export function Project({data,prueba}){
-    console.log (prueba)
-return(
+import { useLanguage } from '../../context/LanguageContext'
 
-<div className='card' >
-<div className='card_image'>
-  <img src= {data.image} />
-</div>
-<div className='card_subtitle'>
-    {data.skills.map(function(skill,i){return <span key ={i}>{skill}</span>
-    })}
-</div>
+export function Project({ data }) {
+  const { language } = useLanguage();
 
-<div className='card_body'>
-  <span className='card_title' >{data.title}</span>
-  <div className='card_description'>{data.description}</div>
-  <div className='card_button'>
-    {data.live && (<button className='card_buttonb1'>Live {'<~>'} </button>) }
-    {data.cached && (<button className='card_buttonb1' >Cached {'≥'}</button>)}
-  </div>
-</div>
-</div>
-)
+  return (
+    <article className='card'>
+      <div className='card_preview' aria-hidden='true'>
+        <span>{data.mark}</span>
+      </div>
+      <div className='card_subtitle'>
+        {data.skills.map(function (skill) {
+          return <span key={skill}>{skill}</span>
+        })}
+      </div>
+
+      <div className='card_body'>
+        <h3 className='card_title'>{data.title[language]}</h3>
+        <p className='card_description'>{data.description[language]}</p>
+        <div className='card_button'>
+          {data.liveUrl && (
+            <a className='card_buttonb1' href={data.liveUrl} target='_blank' rel='noreferrer'>
+              Live ↗
+            </a>
+          )}
+          <a className='card_buttonb1' href={data.repoUrl} target='_blank' rel='noreferrer'>
+            GitHub ↗
+          </a>
+        </div>
+      </div>
+    </article>
+  )
 }
