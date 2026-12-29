@@ -1,15 +1,10 @@
-export function Skill({ data, prueba }) {
-    console.log(prueba)
-
+export function Skill({ data }) {
     return (
         <div className='block'>
             <div className='blockname'>{data.title} </div>
-            <span>{data.span1} </span>
-            <span >{data.span2} </span>
-            <span>{data.span3} </span>
-
+            {data.span1.length > 0 && <span>{data.span1.join(' · ')}</span>}
+            {data.span2.length > 0 && <span>{data.span2.join(' · ')}</span>}
+            {data.span3.length > 0 && <span>{data.span3.join(' · ')}</span>}
         </div>
-
-
     )
 }

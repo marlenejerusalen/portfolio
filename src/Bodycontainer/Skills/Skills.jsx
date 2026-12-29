@@ -1,7 +1,7 @@
-
 import './Skills.css'
 import { Habilities } from './Habilities'
 import { Skill } from './Skill'
+
 export function Skills() {
   return (
     <section className='part3'>
@@ -16,9 +16,9 @@ export function Skills() {
 
         <div className='conjunto_block'>
           <div className='block_list'>
-            
-            {Habilities.map(function(Habilitie,i){return <Skill data={Habilitie} key={i}></Skill>})}
-           
+
+            {Habilities.map(function (Habilitie, i) { return <Skill data={Habilitie} key={i}></Skill> })}
+
 
           </div>
 

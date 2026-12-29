@@ -1,34 +1,33 @@
 export const Habilities =
 [
     {
-        title: 'Lenguages',
-        span1: ['TypeScript ', 'Lua'],
-        span2: ['Phyton ', 'Javascript'],
-        span3: ['']
-    }, 
-    {
-        title: 'Databases',
-        span1: ['SQLite ', 'PostgreSQL'],
-        span2: ['Mongo'],
-        span3: ['']
-    },   
-    {
-        title: 'Other',
-        span1: ['HTML5 ', 'CSS ', 'EJS '],
-        span2: ['REST ', 'Jinja '],
-        span3: ['']
+        title: 'Languages',
+        span1: ['HTML5', 'CSS3', 'JavaScript'],
+        span2: ['Python', 'PHP'],
+        span3: ['SQL']
     },
     {
-        title: 'Tools',
-        span1: ['VSCode ', 'Noevim ', 'Linux '],
-        span2: ['Figma ', ' XFCE ', 'Arch '],
-        span3: ['Git ', 'Front ', 'Awoseme'],
+        title: 'Databases',
+        span1: ['MySQL', 'MariaDB'],
+        span2: ['SQLite'],
+        span3: []
     },
     {
         title: 'Frameworks',
-        span1: ['React ', 'Vue'],
-        span2: ['Disnake ', 'Discord.js'],
-        span3: ['Flask ', 'Express.js']
+        span1: ['React', 'Django'],
+        span2: ['Flask'],
+        span3: []
+    },
+    {
+        title: 'Tools',
+        span1: ['Git', 'GitHub'],
+        span2: ['Docker', 'VS Code'],
+        span3: ['Vercel', 'Linux']
+    },
+    {
+        title: 'Web',
+        span1: ['Responsive Design'],
+        span2: ['REST APIs', 'EmailJS'],
+        span3: ['Google Maps']
     }
- 
 ]
