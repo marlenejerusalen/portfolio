@@ -1,8 +1,4 @@
-import { useLanguage } from '../../context/LanguageContext'
-
 export function Project({ data }) {
-  const { language } = useLanguage();
-
   return (
     <article className='card'>
       <div className='card_preview' aria-hidden='true'>
@@ -15,8 +11,8 @@ export function Project({ data }) {
       </div>
 
       <div className='card_body'>
-        <h3 className='card_title'>{data.title[language]}</h3>
-        <p className='card_description'>{data.description[language]}</p>
+        <h3 className='card_title'>{data.title.en}</h3>
+        <p className='card_description'>{data.description.en}</p>
         <div className='card_button'>
           {data.liveUrl && (
             <a className='card_buttonb1' href={data.liveUrl} target='_blank' rel='noreferrer'>
