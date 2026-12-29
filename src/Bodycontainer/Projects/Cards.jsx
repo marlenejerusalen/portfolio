@@ -47,5 +47,38 @@ export const Cards = [
             pt: 'Site com várias páginas, guias, recursos e conteúdos sobre xadrez.'
         },
         repoUrl: 'https://github.com/marlenejerusalen/Pagina-de-Ajedrez'
+    },
+    {
+        id: 'casa-segura',
+        mark: 'CS',
+        skills: ['Python', 'Django', 'SQLite'],
+        title: {
+            en: 'Casa Segura',
+            es: 'Casa Segura',
+            pt: 'Casa Segura'
+        },
+        description: {
+            en: 'A Django business management app with modules for sales, purchasing, products, and finance.',
+            es: 'Aplicación de gestión con Django y módulos para ventas, compras, productos y finanzas.',
+            pt: 'Aplicação de gestão em Django com módulos de vendas, compras, produtos e finanças.'
+        },
+        repoUrl: 'https://github.com/marlenejerusalen/casasegura'
+    },
+    {
+        id: 'transportes-cruzalta',
+        mark: 'TC',
+        skills: ['HTML', 'CSS', 'JavaScript', 'EmailJS'],
+        title: {
+            en: 'Transportes Cruzalta',
+            es: 'Transportes Cruzalta',
+            pt: 'Transportes Cruzalta'
+        },
+        description: {
+            en: 'Responsive one-page website for a cargo transport and mining logistics company.',
+            es: 'Sitio web responsivo para una empresa de transporte de cargas y logística minera.',
+            pt: 'Site responsivo para uma empresa de transporte de cargas e logística de mineração.'
+        },
+        liveUrl: 'https://transportecruzalta.com',
+        repoUrl: 'https://github.com/marlenejerusalen/empresadetransporte'
     }
 ];
