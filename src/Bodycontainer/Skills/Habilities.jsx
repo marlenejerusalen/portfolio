@@ -14,8 +14,8 @@ export const Habilities =
     },
     {
         title: 'Frameworks',
-        span1: ['React', 'Django'],
-        span2: ['Flask'],
+        span1: ['Django'],
+        span2: [],
         span3: []
     },
     {
